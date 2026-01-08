@@ -16,7 +16,7 @@ Mechanistic analysis of confidence formation in LLMs to detect fabricated citati
 
 ## Blog Post
 
-[Read the full writeup](https://www.saumilsrivastava.ai/blog)
+[Read the full writeup](https://www.saumilsrivastava.ai/blog/debugging-hallucinations-a-mechanistic-investigation-into-model-confidence)
 
 ## Future Work
 
